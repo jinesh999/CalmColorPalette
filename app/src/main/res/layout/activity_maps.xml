@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="20dp"
+    android:background="#F5F6F7"
+    tools:context=".MapsActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/find_peaceful_spots"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#3F51B5"
+        android:layout_marginBottom="30dp"
+        android:layout_marginTop="20dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/search_for_spots"
+        android:textSize="16sp"
+        android:layout_marginBottom="10dp"/>
+
+    <EditText
+        android:id="@+id/etSearchTerm"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/search_hint"
+        android:inputType="textCapWords"
+        android:text=""
+        android:padding="12dp"
+        android:background="@drawable/rounded_edittext_bg"
+        android:layout_marginBottom="20dp"/>
+
+    <Button
+        android:id="@+id/btnSearchMap"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/open_map_search_button"  android:backgroundTint="#FF9800"
+        android:padding="15dp"
+        android:layout_marginBottom="30dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/map_quick_options_label"  android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#607D8B"
+        android:layout_marginBottom="15dp"/>
+
+    <Button
+        android:id="@+id/btnSearchTemple"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/search_temple"
+        android:backgroundTint="#66BB6A"
+        android:textColor="@android:color/white"
+        android:padding="12dp"
+        android:layout_marginBottom="15dp"/>
+
+    <Button
+        android:id="@+id/btnSearchMeditation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/search_meditation"
+        android:backgroundTint="#42A5F5"
+        android:textColor="@android:color/white"
+        android:padding="12dp"
+        android:layout_marginBottom="15dp"/>
+
+    <Button
+        android:id="@+id/btnSearchNature"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/search_nature_spots"
+        android:backgroundTint="#81C784"
+        android:textColor="@android:color/white"
+        android:padding="12dp"/>
+
+</LinearLayout>

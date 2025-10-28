@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "185074057507",
+    "project_id": "calmcolorpalette-d103d",
+    "storage_bucket": "calmcolorpalette-d103d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:185074057507:android:cea4f3c559dc45a0574c96",
+        "android_client_info": {
+          "package_name": "com.example.calmcolorpalette"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC4FTBUWcXmjlRL7_c0stpDC9aDKDqQQPs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

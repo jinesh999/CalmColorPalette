@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_light">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="30dp"
+        android:gravity="center_horizontal"
+        tools:context=".RegisterActivity">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Create Your Account 📝"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/colorPrimaryDark"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="10dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tell us about yourself to access all features."
+            android:textSize="16sp"
+            android:textColor="@color/text_dark"
+            android:textAlignment="center"
+            android:layout_marginBottom="30dp" />
+
+        <EditText
+            android:id="@+id/etFullName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Full Name"
+            android:inputType="textPersonName|textCapWords"
+            android:padding="15dp"
+            android:background="@drawable/rounded_edittext_bg"
+            android:layout_marginBottom="15dp"
+            android:textColor="@color/text_dark"/>
+
+        <EditText
+            android:id="@+id/etAddress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Your City/Area (e.g., Mumbai, Delhi)"
+            android:inputType="textPostalAddress"
+            android:padding="15dp"
+            android:background="@drawable/rounded_edittext_bg"
+            android:layout_marginBottom="15dp"
+            android:textColor="@color/text_dark"/>
+
+        <EditText
+            android:id="@+id/etRegEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Email"
+            android:inputType="textEmailAddress"
+            android:padding="15dp"
+            android:background="@drawable/rounded_edittext_bg"
+            android:layout_marginBottom="15dp"
+            android:textColor="@color/text_dark"/>
+
+        <EditText
+            android:id="@+id/etRegPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Password (Min 6 characters)"
+            android:inputType="textPassword"
+            android:padding="15dp"
+            android:background="@drawable/rounded_edittext_bg"
+            android:layout_marginBottom="30dp"
+            android:textColor="@color/text_dark"/>
+
+        <Button
+            android:id="@+id/btnCompleteRegistration"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="COMPLETE REGISTRATION"
+            android:padding="15dp"
+            android:backgroundTint="@color/colorAccent"
+            android:textColor="@color/text_dark"
+            app:cornerRadius="10dp"/>
+
+        <TextView
+            android:id="@+id/tvAlreadyRegistered"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Already Registered? Login"
+            android:textSize="16sp"
+            android:textColor="@color/colorPrimary"
+            android:layout_marginTop="20dp"
+            android:clickable="true"
+            android:focusable="true"/>
+
+    </LinearLayout>
+</ScrollView>

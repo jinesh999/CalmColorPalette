@@ -1,0 +1,28 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="30dp"
+    android:gravity="center"
+    android:background="#FAFAFA"
+    android:layout_width="match_parent"   android:layout_height="match_parent">
+
+    <TextView
+        android:text="@string/music_discover_title"
+        android:textSize="20sp"
+        android:layout_marginBottom="30dp"
+        android:textColor="#37474F"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/btnPlayYoutube"
+        android:text="@string/play_on_youtube"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/btnPlaySpotify"
+        android:text="@string/play_on_spotify"
+        android:layout_marginTop="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+</LinearLayout>
