@@ -45,7 +45,7 @@ public class SendReportActivity extends BaseActivity {
             File pdfFile = PdfGenerator.generatePdfReport(this, moods);
 
             if (pdfFile != null) {
-                // 3. Send PDF via Email (Calls SharePdfHelper which is configured below to target GMAIL)
+                // 3. Send PDF via Email (Calls SharePdfHelper which is configured below to target ANY email app)
                 SharePdfHelper.shareFile(this, pdfFile, toEmail, getString(R.string.report_share_subject));
 
             } else {
